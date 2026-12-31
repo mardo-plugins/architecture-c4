@@ -1,0 +1,24 @@
+{
+  "api": 1,
+  "id": "mardo.architecture-c4",
+  "name": "Architecture C4",
+  "description": "Explore Structurizr models at three levels, check dependency cycles and export SVG, Mermaid or Markdown.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.dsl", "*.puml", "*.plantuml", "*.mmd", "*.md", "*.markdown"],
+  "permissions": ["clipboard"],
+  "commands": [
+    {"id": "preview", "title": "C4 — Preview architecture…"},
+    {"id": "svg", "title": "C4 — Copy SVG…"},
+    {"id": "mermaid", "title": "C4 — Copy Mermaid…"},
+    {"id": "dependencies", "title": "C4 — Copy full model dependency table"},
+    {"id": "view-table", "title": "C4 — Copy dependency table for a view…"},
+    {"id": "catalog", "title": "C4 — Copy Markdown component catalog"},
+    {"id": "inspect", "title": "C4 — Inspect model and coupling"}
+  ],
+  "settings": [
+    {"id": "theme", "title": "Diagram theme", "type": "choice", "choices": ["light", "dark"], "default": "light"}
+  ]
+}

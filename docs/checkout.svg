@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1710" height="475" viewBox="0 0 1710 475" font-family="Arial, Helvetica, sans-serif">
+<title>Container diagram — Shop</title>
+<desc>4 elements, 4 directed relationships</desc>
+<rect x="0" y="0" width="1710" height="475" rx="0" fill="#f8fafc"/>
+<rect x="26" y="23" width="47" height="39" rx="10" fill="#1561ac"/>
+<text x="49" y="48" text-anchor="middle" font-size="16" font-weight="700" fill="#f8fafc">L2</text>
+<text x="87" y="35" text-anchor="start" font-size="11" font-weight="700" fill="#435970" letter-spacing="1.6">CONTAINER DIAGRAM</text>
+<text x="86" y="60" text-anchor="start" font-size="21" font-weight="700" fill="#102239">Shop</text>
+<path d="M26 77H1684" stroke="#a6b9c9"/>
+<rect x="457" y="92" width="786" height="234" rx="18" fill="#eef4fa" stroke="#a6b9c9" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="475" y="118" text-anchor="start" font-size="13" font-weight="600" fill="#435970">Software system / Shop</text>
+<polyline points="312,222 352,222 462,222 502,222" stroke="#526a82" stroke-width="1.7" stroke-linejoin="round" fill="none"><title>Orders [HTTPS]</title></polyline>
+<polygon class="arrow" points="502,222 491,217 491,227" fill="#526a82"/>
+<polyline points="750,209 790,209 910,222 950,222" stroke="#526a82" stroke-width="1.7" stroke-linejoin="round" fill="none"><title>Dispatch [Queue]</title></polyline>
+<polygon class="arrow" points="950,222 939,217 939,227" fill="#526a82"/>
+<polyline points="1198,222 1238,222 1358,209 1398,209" stroke="#526a82" stroke-width="1.7" stroke-linejoin="round" fill="none"><title>Charge [HTTPS]</title></polyline>
+<polygon class="arrow" points="1398,209 1387,204 1387,214" fill="#526a82"/>
+<polyline points="1398,235 1250,235 1250,334 802,334 802,235 750,235" stroke="#526a82" stroke-width="1.7" stroke-linejoin="round" fill="none"><title>Confirm [Webhook]</title></polyline>
+<polygon class="arrow" points="750,235 761,230 761,240" fill="#526a82"/>
+<text x="407" y="212" text-anchor="middle" font-size="12" font-weight="600" fill="#102239">Orders</text>
+<text x="407" y="241" text-anchor="middle" font-size="11" font-weight="400" fill="#435970">HTTPS</text>
+<rect x="755" y="199" width="34" height="20" rx="8" fill="#f8fafc" stroke="#526a82"/>
+<text x="772" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#102239">1</text>
+<rect x="1203" y="212" width="34" height="20" rx="8" fill="#f8fafc" stroke="#526a82"/>
+<text x="1220" y="226" text-anchor="middle" font-size="11" font-weight="700" fill="#102239">2</text>
+<rect x="1359" y="225" width="34" height="20" rx="8" fill="#f8fafc" stroke="#526a82"/>
+<text x="1376" y="239" text-anchor="middle" font-size="11" font-weight="700" fill="#102239">3</text>
+<g transform="translate(64 146)"><title>Buyer • Person • Places orders</title><rect x="0" y="0" width="248" height="152" rx="13" fill="#104063"/><g fill="white"><circle cx="23" cy="15" r="5"/><path d="M14 29Q14 21 23 21T32 29Z"/></g><text x="41" y="23" text-anchor="start" font-size="11" font-weight="600" fill="#ffffff" letter-spacing="1">PERSON</text><path d="M14 36H234" stroke="white" stroke-opacity=".24"/><text x="124" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Buyer</text><text x="124" y="111" text-anchor="middle" font-size="12" font-weight="400" fill="#f1f6ff">Places orders</text></g>
+<g transform="translate(502 146)"><title>API • Container • Kotlin • Handles orders</title><rect x="0" y="0" width="248" height="152" rx="13" fill="#086a77"/><g fill="white"><path d="M15 12h17v14H15zM15 16h17" fill="none" stroke="white" stroke-width="1.5"/></g><text x="41" y="23" text-anchor="start" font-size="11" font-weight="600" fill="#ffffff" letter-spacing="1">CONTAINER</text><path d="M14 36H234" stroke="white" stroke-opacity=".24"/><text x="124" y="79" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">API</text><text x="124" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#ddf5ff">Kotlin</text><text x="124" y="120" text-anchor="middle" font-size="12" font-weight="400" fill="#f1f6ff">Handles orders</text></g>
+<g transform="translate(950 146)"><title>Worker • Container • Go • Processes receipts</title><rect x="0" y="0" width="248" height="152" rx="13" fill="#086a77"/><g fill="white"><path d="M15 12h17v14H15zM15 16h17" fill="none" stroke="white" stroke-width="1.5"/></g><text x="41" y="23" text-anchor="start" font-size="11" font-weight="600" fill="#ffffff" letter-spacing="1">CONTAINER</text><path d="M14 36H234" stroke="white" stroke-opacity=".24"/><text x="124" y="79" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Worker</text><text x="124" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#ddf5ff">Go</text><text x="124" y="120" text-anchor="middle" font-size="12" font-weight="400" fill="#f1f6ff">Processes receipts</text></g>
+<g transform="translate(1398 146)"><title>Bank • External system • Authorises payments</title><rect x="0" y="0" width="248" height="152" rx="13" fill="#505e70" stroke="#9fb1c2" stroke-dasharray="6 4"/><g fill="white"><path d="M15 12h17v14H15zM15 16h17" fill="none" stroke="white" stroke-width="1.5"/></g><text x="41" y="23" text-anchor="start" font-size="11" font-weight="600" fill="#ffffff" letter-spacing="1">EXTERNAL SYSTEM</text><path d="M14 36H234" stroke="white" stroke-opacity=".24"/><text x="124" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Bank</text><text x="124" y="111" text-anchor="middle" font-size="12" font-weight="400" fill="#f1f6ff">Authorises payments</text></g>
+<text x="26" y="385" text-anchor="start" font-size="11" font-weight="700" fill="#435970" letter-spacing="1.6">RELATIONSHIPS</text>
+<path d="M26 399H1684" stroke="#a6b9c9"/>
+<text x="43" y="420" text-anchor="middle" font-size="12" font-weight="700" fill="#1561ac">1</text>
+<text x="73" y="420" text-anchor="start" font-size="13" font-weight="600" fill="#102239">API → Worker</text>
+<text x="73" y="438" text-anchor="start" font-size="12" font-weight="400" fill="#435970">Dispatch [Queue]</text>
+<text x="595" y="420" text-anchor="middle" font-size="12" font-weight="700" fill="#1561ac">2</text>
+<text x="625" y="420" text-anchor="start" font-size="13" font-weight="600" fill="#102239">Worker → Bank</text>
+<text x="625" y="438" text-anchor="start" font-size="12" font-weight="400" fill="#435970">Charge [HTTPS]</text>
+<text x="1147" y="420" text-anchor="middle" font-size="12" font-weight="700" fill="#1561ac">3</text>
+<text x="1177" y="420" text-anchor="start" font-size="13" font-weight="600" fill="#102239">Bank → API</text>
+<text x="1177" y="438" text-anchor="start" font-size="12" font-weight="400" fill="#435970">Confirm [Webhook]</text>
+</svg>
